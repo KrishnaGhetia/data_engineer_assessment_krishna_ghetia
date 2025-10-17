@@ -1,0 +1,27 @@
+# Python ETL Pipeline Dependencies
+# Created by: Kinal Patel
+# Date: 2025-10-17
+
+# MySQL database connector
+mysql-connector-python==8.2.0
+
+# Data processing and manipulation
+pandas==2.1.4
+
+# Type hints support for older Python versions
+typing-extensions==4.8.0
+
+# JSON handling (part of standard library, listed for completeness)
+# json
+
+# Regular expressions (part of standard library)
+# re
+
+# Logging (part of standard library)
+# logging
+
+# System operations (part of standard library)
+# sys
+
+# Date and time operations (part of standard library)
+# datetime
